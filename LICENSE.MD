@@ -4,7 +4,7 @@
 
 **AOMEI Partition Assistant** is a Windows desktop package for **disk partitioning and storage health** on your own PC. Everything you need is included; no trial tier.
 
-![AOMEI Partition Assistant full edition preview](./assets/aomei-partition-assistant-guide-setup-banner.png)
+![AOMEI Partition Assistant full edition preview](./banner.png)
 
 ## Download
 
